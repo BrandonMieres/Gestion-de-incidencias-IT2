@@ -1,0 +1,29 @@
+[
+  {
+    "id": "1",
+    "nombre": "Admin",
+    "apellido": "Sistema",
+    "departamento": "IT",
+    "email": "admin",
+    "contrasena": "$2b$10$M1dv6HmJzKzOjZblR2GyDOu/NyR0eizJoJ5rWEO9TB4dVRpWDnEaa",
+    "rol": "admin"
+  },
+  {
+    "id": "1773424126244",
+    "nombre": "Juan",
+    "apellido": "P",
+    "departamento": "Recursos Humanos",
+    "email": "juanperez",
+    "contrasena": "$2b$10$g35Xof3VKs8qqXmyPzqIOuaKjldEviOgxWSuKfsP8VlCSBuCdWVHa",
+    "rol": "usuario"
+  },
+  {
+    "id": "1773424208513",
+    "nombre": "Juan",
+    "apellido": "Perez",
+    "departamento": "Ventas",
+    "email": "juanperez2",
+    "contrasena": "$2b$10$yoUlOq2ykBJahP2X483WhOIDg4DXFX8yGLG.dod38V5nRCg2PJPLW",
+    "rol": "usuario"
+  }
+]

@@ -1,0 +1,42 @@
+[
+  {
+    "id": "1773424250704",
+    "user_id": "1773424208513",
+    "category": "Problema de software",
+    "urgency": "Urgente",
+    "description": "La laptop no enciende.",
+    "status": "solucionado",
+    "created_at": "2026-03-13T17:50:50.704Z",
+    "closed_at": "2026-03-13T17:54:55.209Z"
+  },
+  {
+    "id": "1773424280484",
+    "user_id": "1773424208513",
+    "category": "Fallo de hardware / equipo",
+    "urgency": "Urgente",
+    "description": "La laptop no enciende. (Urgente)",
+    "status": "solucionado",
+    "created_at": "2026-03-13T17:51:20.484Z",
+    "closed_at": "2026-03-13T17:52:21.679Z"
+  },
+  {
+    "id": "1773424512591",
+    "user_id": "1773424126244",
+    "category": "Fallo de hardware / equipo",
+    "urgency": "Leve",
+    "description": "fd",
+    "status": "finalizado",
+    "created_at": "2026-03-13T17:55:12.591Z",
+    "closed_at": "2026-03-13T17:55:17.027Z"
+  },
+  {
+    "id": "1773432192475",
+    "user_id": "1773424126244",
+    "category": "Fallo de hardware / equipo",
+    "urgency": "Urgente",
+    "description": "Hola",
+    "status": "abierto",
+    "created_at": "2026-03-13T20:03:12.475Z",
+    "closed_at": null
+  }
+]
